@@ -1,0 +1,70 @@
+[
+    {
+      "slug": "getting-started-with-nextjs",
+      "title": "Getting Started with Next.js",
+      "date": "2026-01-15",
+      "content": "# Getting Started with Next.js\n\n- Next.js is a powerful React framework\n- It provides built-in optimization\n- Easy to set up and deploy\n- Great for both static and dynamic applications",
+      "comments": [
+        {
+          "id": 1,
+          "author": "Alice",
+          "text": "Great introduction to Next.js App Router!"
+        },
+        {
+          "id": 2,
+          "author": "Bob",
+          "text": "Love the clean layout and semantic HTML."
+        }
+      ]
+    },
+    {
+      "slug": "react-hooks-guide",
+      "title": "React Hooks Guide",
+      "date": "2026-02-10",
+      "content": "# React Hooks Guide\n\n- useState for managing component state\n- useEffect for side effects\n- useContext for passing data\n- Custom hooks for reusable logic",
+      "comments": [
+        {
+          "id": 1,
+          "author": "Bob",
+          "text": "Super clear explanation of React hooks.",
+          "date": "2026-02-10",
+          "time": "10:00"
+        }
+      ]
+    },
+    {
+      "slug": "typescript-best-practices",
+      "title": "TypeScript Best Practices",
+      "date": "2026-03-05",
+      "content": "# TypeScript Best Practices\n\n- Use strict mode for better type checking\n- Define interfaces for complex types\n- Use type inference when possible\n- Avoid using 'any' type",
+      "comments": []
+    },
+    {
+      "slug": "javascript-best-practices",
+      "title": "JavaScript Best Practices",
+      "date": "2026-04-20",
+      "content": "# JavaScript Best Practices\n\n- Use strict mode for better performance\n- Use let and const for variable declaration\n- Use arrow functions for anonymous functions\n- Use template literals for string interpolation",
+      "comments": []
+    },
+    {
+      "slug": "python-best-practices",
+      "title": "Python Best Practices",
+      "date": "2026-05-15",
+      "content": "# Python Best Practices\n\n- Use strict mode for better performance\n- Use let and const for variable declaration\n- Use arrow functions for anonymous functions\n- Use template literals for string interpolation",
+      "comments": []
+    },
+    {
+      "slug": "java-best-practices",
+      "title": "Java Best Practices",
+      "date": "2026-06-10",
+      "content": "# Java Best Practices\n\n- Use strict mode for better performance\n- Use let and const for variable declaration\n- Use arrow functions for anonymous functions\n- Use template literals for string interpolation",
+      "comments": []
+    },
+    {
+      "slug": "c-sharp-best-practices",
+      "title": "C# Best Practices",
+      "date": "2026-07-05",
+      "content": "# C# Best Practices\n\n- Use strict mode for better performance\n- Use let and const for variable declaration\n- Use arrow functions for anonymous functions\n- Use template literals for string interpolation",
+      "comments": []
+    }
+  ]
